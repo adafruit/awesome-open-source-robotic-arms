@@ -31,6 +31,8 @@ Ordered by most recent first
 
 ## Guides
 
+* [BotsTest AI Lab](https://ai.botstest.com/) - Browser-based 3D robotics simulator featuring 26 verified 6-DOF robot arms (Panda, UR5e, KUKA iiwa, WidowX, SO-101) with closed-loop PID/LQR/MPC/ADRC control.
+
 ## Community
 
 
